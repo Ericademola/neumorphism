@@ -71,7 +71,6 @@ body {
 }
 
 .light-source-top-left {
-    background-color: yellow;
     position: absolute;
     top: 0px;
     left: 0px;
@@ -131,6 +130,10 @@ body {
     border-bottom-left-radius: unset;
     border-top-right-radius: unset;
     border-top-left-radius: 30px;
+}
+
+.active {
+    background-color: yellow;
 }
 
 .center {
